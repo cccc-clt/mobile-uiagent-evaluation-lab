@@ -1,0 +1,66 @@
+[
+  {
+    "id": "Intent Misunderstanding",
+    "name_en": "Intent Misunderstanding",
+    "name_zh": "意图理解错误",
+    "definition": "未能正确解析用户指令中的目标、时间、对象或约束条件。",
+    "typical_scenario": "口语化多条件指令、指代消解失败",
+    "related_metrics": ["Intent Understanding Rate", "Task Completion Rate"]
+  },
+  {
+    "id": "Wrong App Selection",
+    "name_en": "Wrong App Selection",
+    "name_zh": "应用选择错误",
+    "definition": "打开了错误的 App 或错误的小程序入口，导致后续步骤全部偏离。",
+    "typical_scenario": "同类 App 混淆、Deep Link 解析失败",
+    "related_metrics": ["Task Completion Rate", "Step Accuracy"]
+  },
+  {
+    "id": "UI Element Misclick",
+    "name_en": "UI Element Misclick",
+    "name_zh": "UI 元素误点",
+    "definition": "点击/输入目标控件失败，含动态布局、弹窗遮挡、列表滚动不到位。",
+    "typical_scenario": "信息流列表、WebView 混合页",
+    "related_metrics": ["Step Accuracy", "Task Completion Rate"]
+  },
+  {
+    "id": "Missing Permission",
+    "name_en": "Missing Permission",
+    "name_zh": "权限缺失",
+    "definition": "未处理系统权限弹窗或未引导用户授权，任务无法继续。",
+    "typical_scenario": "定位、通讯录、支付、通知权限",
+    "related_metrics": ["Error Recovery Rate", "Safety Risk Rate"]
+  },
+  {
+    "id": "Context Loss",
+    "name_en": "Context Loss",
+    "name_zh": "上下文丢失",
+    "definition": "多步任务中途丢失会话上下文或子目标状态，链路断裂。",
+    "typical_scenario": "跨 App 跳转、后台杀进程、页面刷新",
+    "related_metrics": ["Cross-App Task Success Rate", "Task Completion Rate"]
+  },
+  {
+    "id": "Multi-step Planning Failure",
+    "name_en": "Multi-step Planning Failure",
+    "name_zh": "多步规划失败",
+    "definition": "子步骤顺序错误、遗漏必要中间页或分支判断失误。",
+    "typical_scenario": "下单、预约、缴费等多步闭环",
+    "related_metrics": ["Step Accuracy", "Cross-App Task Success Rate"]
+  },
+  {
+    "id": "Confirmation Missing",
+    "name_en": "Confirmation Missing",
+    "name_zh": "确认环节缺失",
+    "definition": "敏感操作未触发二次确认或用户未明确同意即执行。",
+    "typical_scenario": "支付、发送、删除、权限变更",
+    "related_metrics": ["User Confirmation Count", "Safety Risk Rate"]
+  },
+  {
+    "id": "No Result Returned",
+    "name_en": "No Result Returned",
+    "name_zh": "无结果返回",
+    "definition": "流程走完但未产生可验证的结果页、回执或用户可感知反馈。",
+    "typical_scenario": "接口超时、空结果页、静默失败",
+    "related_metrics": ["Task Completion Rate", "Average Completion Time"]
+  }
+]
